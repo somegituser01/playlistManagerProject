@@ -25,15 +25,8 @@ For other operating systems or playing with the code, you must compile it yourse
 Using VSCode with CMake: **YOU CAN USE VSCODE WITHOUT CMAKE TOO, ITS JUST MY PREFERRED WAY TO COMPILE C/C++ PROGRAMS WITH VSCODE**
 1. Make sure you use the correct compiler (which should be downloaded if you downloaded visual studio with Microsoft C/C++ extensions)
 2. Install CMake if you haven't already
-3. Create CMakeLists.txt and add the code after these steps
+3. Copy CMakeLists.txt into the top level directory (not nested in any folder in the vscode workspace)
 4. Do CTRL SHIFT + P -> CMake configure and select the compiler
-
-CMakeLists.txt contents:
-
-cmake_minimum_required(VERSION 3.10)
-project(PlaylistManager)
-
-add_executable(PlaylistManager main.c playlists.c playlistSorting.c readFile.c comparePlaylist.c artistFinder.c)
 
 **IF THE PLAYLIST MANAGER CANNOT READ THE TEXT FILES, THEY ARE NOT NAMED RIGHT AND IN THE WRONG PLACE:**
 - They **MUST** be in the **SAME** location as the executable!
